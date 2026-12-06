@@ -103,6 +103,7 @@ parameters:
 
 - You must target at least one entity, device, or area.
 - Refer to the [Z-Wave JS Command Class documentation](https://zwave-js.github.io/node-zwave-js/#/api/CCs/index) for the available methods and parameters.
+- Only administrators can run this action. Automations can still run it, but a script started by a non-admin user can't.
 
 {% include actions/stuck.md %}
 

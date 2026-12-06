@@ -139,6 +139,7 @@ value_format:
 
 - You must target at least one entity, device, or area.
 - To find the available parameters and values for your device, look it up in the [Z-Wave JS device database](https://devices.zwave-js.io/).
+- Only administrators can run this action. Automations can still run it, but a script started by a non-admin user can't.
 
 {% include actions/stuck.md %}
 

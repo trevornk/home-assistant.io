@@ -125,6 +125,7 @@ options:
 
 - When not broadcasting, target at least two entities or devices on the same Z-Wave network.
 - Multicast only works for devices on the same Z-Wave network.
+- Only administrators can run this action. Automations can still run it, but a script started by a non-admin user can't.
 
 {% include actions/stuck.md %}
 

@@ -126,6 +126,7 @@ wait_for_result:
 
 - You must target at least one entity, device, or area.
 - This action does minimal validation. If it isn't working, double-check the command class, property, and value against the Z-Wave JS documentation.
+- Only administrators can run this action. Automations can still run it, but a script started by a non-admin user can't.
 
 {% include actions/stuck.md %}
 
